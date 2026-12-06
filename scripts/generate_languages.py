@@ -1,4 +1,5 @@
 import json
+import math
 import urllib.request
 from pathlib import Path
 from xml.sax.saxutils import escape
@@ -19,6 +20,13 @@ LANGUAGE_COLORS = {
     "JavaScript": "#f1e05a",
     "Rust": "#dea584",
     "Pascal": "#E3F171",
+    "TypeScript": "#3178c6",
+    "Go": "#00ADD8",
+    "Kotlin": "#A97BFF",
+    "Swift": "#F05138",
+    "Ruby": "#701516",
+    "PHP": "#4F5D95",
+    "Other": "#8b949e",
 }
 
 
@@ -40,11 +48,7 @@ def get_repositories():
     page = 1
 
     while True:
-        url = (
-            f"{API_URL}"
-            f"?type=public&per_page=100&page={page}"
-        )
-
+        url = f"{API_URL}?type=public&per_page=100&page={page}"
         data = get_json(url)
 
         if not data:
@@ -64,16 +68,11 @@ def collect_languages(repositories):
     totals = {}
 
     for repository in repositories:
-
         if repository["fork"]:
             continue
 
         name = repository["name"]
-
-        url = (
-            f"https://api.github.com/repos/"
-            f"{USERNAME}/{name}/languages"
-        )
+        url = f"https://api.github.com/repos/{USERNAME}/{name}/languages"
 
         languages = get_json(url)
 
@@ -84,7 +83,6 @@ def collect_languages(repositories):
 
 
 def generate_svg(languages):
-
     total = sum(languages.values())
 
     if total == 0:
@@ -96,11 +94,23 @@ def generate_svg(languages):
         reverse=True
     )
 
-    sorted_languages = sorted_languages[:8]
+    visible = sorted_languages[:5]
+    remaining = sorted_languages[5:]
 
-    width = 700
-    row_height = 38
-    height = 105 + len(sorted_languages) * row_height
+    if remaining:
+        other_size = sum(size for _, size in remaining)
+        visible.append(("Other", other_size))
+
+    width = 340
+    height = 200
+
+    center_x = 91
+    center_y = 112
+
+    radius = 49
+    stroke_width = 19
+
+    circumference = 2 * math.pi * radius
 
     svg = [
         f'<svg xmlns="http://www.w3.org/2000/svg" '
@@ -108,65 +118,95 @@ def generate_svg(languages):
         f'viewBox="0 0 {width} {height}">',
 
         """
-        <rect width="100%" height="100%" rx="8"
-              fill="#0d1117" stroke="#30363d"/>
+        <rect x="1" y="1" width="338" height="198"
+              rx="5" fill="#0d1117"
+              stroke="#2e343b"/>
 
-        <text x="28" y="38"
+        <text x="20" y="30"
               fill="#e6edf3"
-              font-size="22"
+              font-size="20"
               font-family="Segoe UI, sans-serif">
             Languages
         </text>
+        """,
 
-        <text x="28" y="62"
-              fill="#8b949e"
-              font-size="12"
-              font-family="Segoe UI, sans-serif">
-            Distribution across public repositories
-        </text>
+        f"""
+        <circle cx="{center_x}" cy="{center_y}"
+                r="{radius}"
+                fill="none"
+                stroke="#21262d"
+                stroke-width="{stroke_width}"/>
         """
     ]
 
-    y = 94
+    offset = 0
 
-    for language, size in sorted_languages:
-
+    for language, size in visible:
         percentage = size / total * 100
+        segment_length = circumference * percentage / 100
 
         color = LANGUAGE_COLORS.get(language, "#8b949e")
 
-        bar_width = 644 * percentage / 100
+        svg.append(
+            f"""
+            <circle
+                cx="{center_x}"
+                cy="{center_y}"
+                r="{radius}"
+                fill="none"
+                stroke="{color}"
+                stroke-width="{stroke_width}"
+                stroke-dasharray="{segment_length} {circumference}"
+                stroke-dashoffset="{-offset}"
+                transform="rotate(-90 {center_x} {center_y})"
+            />
+            """
+        )
+
+        offset += segment_length
+
+    svg.append(
+        f"""
+        <text x="{center_x}" y="{center_y + 5}"
+              fill="#e6edf3"
+              font-size="19"
+              font-weight="bold"
+              text-anchor="middle"
+              font-family="Segoe UI, sans-serif">
+            100%
+        </text>
+        """
+    )
+
+    y = 73
+
+    for language, size in visible:
+        percentage = size / total * 100
+        color = LANGUAGE_COLORS.get(language, "#8b949e")
 
         svg.append(
             f"""
-            <text x="28" y="{y}"
+            <circle cx="181" cy="{y - 4}"
+                    r="5" fill="{color}"/>
+
+            <text x="194" y="{y}"
                   fill="#c9d1d9"
-                  font-size="13"
+                  font-size="12"
                   font-family="Segoe UI, sans-serif">
                 {escape(language)}
             </text>
 
-            <text x="672" y="{y}"
+            <text x="322" y="{y}"
                   fill="#8b949e"
-                  font-size="13"
+                  font-size="12"
                   text-anchor="end"
                   font-family="Segoe UI, sans-serif">
                 {percentage:.1f}%
             </text>
-
-            <rect x="28" y="{y + 9}"
-                  width="644" height="7"
-                  rx="3.5"
-                  fill="#21262d"/>
-
-            <rect x="28" y="{y + 9}"
-                  width="{bar_width:.2f}" height="7"
-                  rx="3.5"
-                  fill="{color}"/>
             """
         )
 
-        y += row_height
+        y += 23
 
     svg.append("</svg>")
 
@@ -174,7 +214,6 @@ def generate_svg(languages):
 
 
 def main():
-
     print("Getting repositories...")
 
     repositories = get_repositories()
@@ -185,15 +224,11 @@ def main():
 
     languages = collect_languages(repositories)
 
-    print("Generating SVG...")
+    print("Generating donut chart...")
 
     svg = generate_svg(languages)
 
-    OUTPUT_FILE.parent.mkdir(
-        parents=True,
-        exist_ok=True
-    )
-
+    OUTPUT_FILE.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT_FILE.write_text(svg, encoding="utf-8")
 
     print(f"Done! Saved to {OUTPUT_FILE}")

@@ -86,6 +86,12 @@ My goal is to build a solid foundation in IT, continuously expand my technical k
 
 <img src="./profile-summary-card-output/github_dark/4-productive-time.svg" width="100%" alt="Productive Time">
 
+## LENGTH OF A WORK SERIES
+
+<br>
+
+<img src="https://streak-stats.demolab.com?user=Serwann-cmd&theme=github-dark&hide_border=true" width="100%" alt="GitHub Streak Stats">
+
 </td>
 </tr>
 </table>

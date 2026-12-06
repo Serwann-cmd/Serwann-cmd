@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="219" viewBox="0 0 700 219">
+
+        <rect width="100%" height="100%" rx="8"
+              fill="#0d1117" stroke="#30363d"/>
+
+        <text x="28" y="38"
+              fill="#e6edf3"
+              font-size="22"
+              font-family="Segoe UI, sans-serif">
+            Languages
+        </text>
+
+        <text x="28" y="62"
+              fill="#8b949e"
+              font-size="12"
+              font-family="Segoe UI, sans-serif">
+            Distribution across public repositories
+        </text>
+        
+
+            <text x="28" y="94"
+                  fill="#c9d1d9"
+                  font-size="13"
+                  font-family="Segoe UI, sans-serif">
+                C
+            </text>
+
+            <text x="672" y="94"
+                  fill="#8b949e"
+                  font-size="13"
+                  text-anchor="end"
+                  font-family="Segoe UI, sans-serif">
+                57.1%
+            </text>
+
+            <rect x="28" y="103"
+                  width="644" height="7"
+                  rx="3.5"
+                  fill="#21262d"/>
+
+            <rect x="28" y="103"
+                  width="367.87" height="7"
+                  rx="3.5"
+                  fill="#555555"/>
+            
+
+            <text x="28" y="132"
+                  fill="#c9d1d9"
+                  font-size="13"
+                  font-family="Segoe UI, sans-serif">
+                Python
+            </text>
+
+            <text x="672" y="132"
+                  fill="#8b949e"
+                  font-size="13"
+                  text-anchor="end"
+                  font-family="Segoe UI, sans-serif">
+                24.6%
+            </text>
+
+            <rect x="28" y="141"
+                  width="644" height="7"
+                  rx="3.5"
+                  fill="#21262d"/>
+
+            <rect x="28" y="141"
+                  width="158.47" height="7"
+                  rx="3.5"
+                  fill="#3572A5"/>
+            
+
+            <text x="28" y="170"
+                  fill="#c9d1d9"
+                  font-size="13"
+                  font-family="Segoe UI, sans-serif">
+                Pascal
+            </text>
+
+            <text x="672" y="170"
+                  fill="#8b949e"
+                  font-size="13"
+                  text-anchor="end"
+                  font-family="Segoe UI, sans-serif">
+                18.3%
+            </text>
+
+            <rect x="28" y="179"
+                  width="644" height="7"
+                  rx="3.5"
+                  fill="#21262d"/>
+
+            <rect x="28" y="179"
+                  width="117.66" height="7"
+                  rx="3.5"
+                  fill="#E3F171"/>
+            
+</svg>

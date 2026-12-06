@@ -72,7 +72,7 @@ My goal is to build a solid foundation in IT, continuously expand my technical k
 
 ## MOST USED LANGUAGES
 
-<img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" width="100%" alt="Most Used Languages">
+<img src="./assets/languages.svg" width="100%" alt="Programming Languages">
 
 <br><br>
 

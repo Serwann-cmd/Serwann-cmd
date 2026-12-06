@@ -38,21 +38,33 @@
 
 ## ABOUT ME
 
-First-year student at VyatSU, studying computer science and software development.
+I am a first-year student at Vyatka State University (VyatSU), studying Computer Science and Engineering, specializing in Software and hardware solutions in artificial intelligence systems.
 
-Interested in programming, algorithms, computer science and understanding how things work under the hood.
+My interests include programming, algorithms, computer science, and understanding how things work under the hood.
 
-Focused on building a strong foundation in software development.
+My goal is to build a solid foundation in IT, continuously expand my technical knowledge, and develop a deep understanding of the technologies I work with. I aspire to become a skilled and in-demand
 
 <br>
 
 ## CURRENTLY LEARNING
 
-- **C** — programming fundamentals, functions and memory management.
-- **C++** — language fundamentals and algorithms.
-- **Python** — problem solving and automation.
-- **C#** — language fundamentals and .NET.
-- **Pascal** — university coursework.
+- **C** — fundamentals, functions, and memory management.
+- **C++** — core language features and algorithms.
+- **Python** — problem-solving and automation.
+- **C#** — language fundamentals and the .NET platform.
+- **Pascal** — as part of my university curriculum.
+
+<br>
+
+## FUTURE GOALS
+
+- **C** — advanced memory management, pointers, and low-level programming.
+- **C++** — advanced language features, algorithms, system programming, and object-oriented programming.
+- **Python** — advanced programming, automation, and machine learning.
+- **C#** — object-oriented programming and the .NET ecosystem.
+- **Java** — object-oriented programming and application development.
+- **JavaScript** — web development and interactive applications.
+- **Rust** — systems programming, memory safety, and performance.
 
 </td>
 

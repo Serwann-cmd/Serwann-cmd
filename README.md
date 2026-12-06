@@ -38,7 +38,7 @@
 
 ## ABOUT ME
 
-I am a first-year student at Vyatka State University (VyatSU), studying Computer Science and Engineering, specializing in Software and hardware solutions in artificial intelligence systems.
+I'm a first-year student at Vyatka State University (VyatSU), studying Computer Science and Engineering, specializing in Software and hardware solutions in artificial intelligence systems.
 
 My interests include programming, algorithms, computer science, and understanding how things work under the hood.
 

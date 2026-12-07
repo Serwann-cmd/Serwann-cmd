@@ -26,7 +26,7 @@
                 fill="none"
                 stroke="#555555"
                 stroke-width="19"
-                stroke-dasharray="175.8673916024565 307.8760800517997"
+                stroke-dasharray="154.91712131323754 307.8760800517997"
                 stroke-dashoffset="0"
                 transform="rotate(-90 91 112)"
             />
@@ -39,8 +39,8 @@
                 fill="none"
                 stroke="#3572A5"
                 stroke-width="19"
-                stroke-dasharray="75.76140366585736 307.8760800517997"
-                stroke-dashoffset="-175.8673916024565"
+                stroke-dasharray="103.412153267992 307.8760800517997"
+                stroke-dashoffset="-154.91712131323754"
                 transform="rotate(-90 91 112)"
             />
             
@@ -52,8 +52,8 @@
                 fill="none"
                 stroke="#E3F171"
                 stroke-width="19"
-                stroke-dasharray="56.247284783485846 307.8760800517997"
-                stroke-dashoffset="-251.62879526831387"
+                stroke-dasharray="49.54680547057017 307.8760800517997"
+                stroke-dashoffset="-258.3292745812295"
                 transform="rotate(-90 91 112)"
             />
             
@@ -83,7 +83,7 @@
                   font-size="12"
                   text-anchor="end"
                   font-family="Segoe UI, sans-serif">
-                57.1%
+                50.3%
             </text>
             
 
@@ -102,7 +102,7 @@
                   font-size="12"
                   text-anchor="end"
                   font-family="Segoe UI, sans-serif">
-                24.6%
+                33.6%
             </text>
             
 
@@ -121,7 +121,7 @@
                   font-size="12"
                   text-anchor="end"
                   font-family="Segoe UI, sans-serif">
-                18.3%
+                16.1%
             </text>
             
 </svg>

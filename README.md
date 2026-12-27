@@ -24,7 +24,7 @@
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=c,cpp,python,cs,java,js,rust" />
+<img src="https://skillicons.dev/icons?i=c,cpp,cs,python,java,js,rust" />
 
 <img src="https://img.shields.io/badge/Pascal-181818?style=for-the-badge&logoColor=white" />
 

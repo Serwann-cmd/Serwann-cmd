@@ -30,7 +30,7 @@
 
 ### Development Tools
 
-<img src="https://skillicons.dev/icons?i=vscode,visualstudio,pycharm,idea,git,github" />
+<img src="https://skillicons.dev/icons?i=vscode,visualstudio,pycharm,idea,clion,git,github,latex" />
 
 <img src="https://img.shields.io/badge/Tinkercad-1477D1?style=for-the-badge&logoColor=white" />
 

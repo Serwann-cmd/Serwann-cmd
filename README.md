@@ -95,6 +95,11 @@ My goal is to build a solid foundation in IT, continuously expand my technical k
 </td>
 </tr>
 </table>
+<br><br>
+
+## LIFETIME ACTIVE DAYS
+
+<img src="./assets/active-days.svg" width="100%" alt="Lifetime Active Days">
 
 ---
 

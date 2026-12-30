@@ -46,6 +46,17 @@ My goal is to build a solid foundation in IT, continuously expand my technical k
 
 <br>
 
+## MY APPROACH TO LEARNING
+
+- I want to understand, not just remember.
+- I like knowing how things work.
+- I believe practice is just as important as theory.
+- I don't mind making mistakes if I learn from them.
+- I prefer taking my time and doing things right.
+- I believe there is always more to learn.
+
+<br>
+
 ## CURRENTLY LEARNING
 
 - **C** — fundamentals, functions, and memory management.
